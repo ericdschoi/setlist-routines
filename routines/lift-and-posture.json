@@ -1,0 +1,6 @@
+{"kind": "schedule", "name": "Lift + Posture",
+ "rotation": ["Strength A", "Strength B"], "liftsPerWeek": 3,
+ "shift": {"session": "Quick 20", "liftsPerWeek": 2},
+ "afterLift": "Posture Block",
+ "restDay": "Posture Daily",
+ "restDaysBetweenLifts": 1}
