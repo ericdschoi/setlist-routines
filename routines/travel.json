@@ -1,0 +1,7 @@
+{"name": "Travel", "exercises": [
+  {"name": "split squat", "sets": 3, "amount": 10, "perSide": true, "restSeconds": 45},
+  {"name": "push-up", "sets": 3, "amount": 12, "restSeconds": 45},
+  {"name": "single-leg glute bridge", "sets": 3, "amount": 12, "perSide": true, "restSeconds": 45},
+  {"name": "superman", "sets": 3, "amount": 10, "restSeconds": 30},
+  {"name": "side plank", "sets": 2, "amount": 30, "unit": "seconds", "perSide": true, "restSeconds": 30}
+]}
